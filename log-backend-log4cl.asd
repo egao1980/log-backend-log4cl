@@ -1,7 +1,7 @@
 (defsystem "log-backend-log4cl"
   :version "0.1.1"
   :description "log4cl backend for log-protocol"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("log-protocol" "log4cl")
   :serial t
