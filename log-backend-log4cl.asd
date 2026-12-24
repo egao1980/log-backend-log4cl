@@ -11,7 +11,7 @@
   :in-order-to ((test-op (test-op "log-backend-log4cl/tests"))))
 
 (defsystem "log-backend-log4cl/tests"
-  :depends-on ("log-backend-log4cl" "rove")
+  :depends-on ("log-backend-log4cl" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
