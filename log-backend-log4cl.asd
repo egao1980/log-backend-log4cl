@@ -1,9 +1,9 @@
 (defsystem "log-backend-log4cl"
-  :version "0.1.1"
+  :version "0.2.0"
   :description "log4cl backend for log-protocol"
   :author "Nikolai Matiushev"
   :license "MIT"
-  :depends-on ("log-protocol" "log4cl")
+  :depends-on ((:version "log-protocol" "0.2.0") "log4cl")
   :serial t
   :pathname "src"
   :components ((:file "package")
